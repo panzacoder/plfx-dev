@@ -8,6 +8,7 @@ import {
 import Typography from '@/components/ui/typography'
 import { Github, Linkedin, Mail } from 'lucide-react'
 import Image from 'next/image'
+import { Wave } from './wave'
 
 export default function HomePage() {
   return (
@@ -31,7 +32,7 @@ export default function HomePage() {
       <div className="grid-reverse grid grid-flow-row grid-cols-1 place-items-center md:grid-cols-[300px_1fr]">
         <div className="order-2 text-lg md:order-1">
           <Typography variant="h2" className="text-center md:text-start">
-            👋 I'm Jake.
+            <Wave /> I'm Jake.
           </Typography>
           <div className="max-w-sm">
             <Typography variant="body">
