@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Film Meter support</title>
+  <meta name="description" content="Help with metering, rolls, history and exports in Film Meter for iPhone.">
+  <style>
+    :root { color-scheme: light dark; --ink: #1d1b18; --dim: #625d55; --ground: #fbfaf7; --line: #ddd8ce; --link: #8a5200; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #f1ede5; --dim: #aaa398; --ground: #141311; --line: #38342e; --link: #f0b04c; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--ground); color: var(--ink); font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+    main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+    main { padding-top: 3rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; }
+    h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.25rem 0 .5rem; }
+    p, ul, ol { margin: 0 0 1rem; }
+    li { margin-bottom: .4rem; }
+    ul, ol { padding-left: 1.4rem; }
+    a { color: var(--link); }
+    .dim, footer { color: var(--dim); }
+    footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.25rem; padding-bottom: 3rem; font-size: .9375rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Film Meter support</h1>
+    <p>Need help, or found a problem? Write to <a href="mailto:jake%2Bfilm@plfx.studio">jake+film@plfx.studio</a>.</p>
+
+    <h2>Getting started</h2>
+    <ol>
+      <li>Open <strong>Settings</strong> with the gear button and add your camera and lens. Choose the shutter speeds and apertures they actually have, or start from a preset and check each value.</li>
+      <li>Add your film with the ISO printed on the box, then load a roll into your camera.</li>
+      <li>Return to the viewfinder and point your iPhone at the scene. Film Meter shows an aperture and shutter speed that your camera can use.</li>
+      <li>Set your film camera to match, then tap the round shutter button to log the frame.</li>
+    </ol>
+    <p>To see the guided setup again, open Settings and choose <strong>Setup &amp; camera tour</strong>.</p>
+
+    <h2>Using the meter</h2>
+    <ul>
+      <li><strong>Meter a subject:</strong> tap it in the viewfinder. Drag the spot to move it.</li>
+      <li><strong>Return to average metering:</strong> drag the spot onto the trash icon that replaces the shutter button.</li>
+      <li><strong>Hold a setting:</strong> tap the aperture or shutter speed and choose a value. The other setting follows the light. Tap <strong>Auto</strong> to release it.</li>
+      <li><strong>Make the exposure brighter or darker:</strong> drag up or down on the viewfinder. The button beside the scale returns the adjustment to zero.</li>
+    </ul>
+
+    <h2>The shutter button is dimmed</h2>
+    <p>Film Meter logs a frame only when it has a camera, a lens, a loaded roll and a settled reading. The message near the exposure tells you what is missing.</p>
+    <ul>
+      <li><strong>Set up your camera &amp; lens</strong> or <strong>Load film into this camera:</strong> tap the message.</li>
+      <li><strong>Live estimate · settling:</strong> hold the phone steady for a moment.</li>
+      <li><strong>Below metering range:</strong> the scene is too dark for the iPhone to measure reliably.</li>
+    </ul>
+    <p><strong>Hardware limit</strong> is different. The reading is valid, but your camera or lens has no setting that goes further in that direction.</p>
+
+    <h2>The camera does not work</h2>
+    <p>If Film Meter says camera permission is required, tap <strong>Open Settings</strong> and turn on Camera. If the camera is paused, close other apps that use it and reopen Film Meter.</p>
+
+    <h2>Readings look wrong</h2>
+    <p>Compare Film Meter with a meter you trust, in several kinds of light, before you rely on it. If the difference is consistent, adjust it under <strong>Settings → Calibration</strong>. You can reset the adjustment there too.</p>
+    <p>Tapping a subject gives that area more weight. It is not a narrow spot meter, so bright or dark surroundings can still affect the reading.</p>
+
+    <h2>Rolls and frames</h2>
+    <ul>
+      <li><strong>See your shots:</strong> tap the thumbnail beside the shutter button.</li>
+      <li><strong>Correct the frame count:</strong> tap the frame number, then choose <strong>Advance frame count</strong> or <strong>Reduce frame count</strong>.</li>
+      <li><strong>Finish or load a roll:</strong> tap the frame number and choose <strong>Manage roll</strong>. Each camera keeps its own roll.</li>
+      <li><strong>Delete a frame:</strong> open its photo, tap <strong>Info</strong>, then <strong>Delete frame</strong>. This cannot be undone.</li>
+      <li><strong>A photo is missing:</strong> the exposure is saved first, so your settings are still there even if the photo failed.</li>
+    </ul>
+
+    <h2>Export and backup</h2>
+    <p>Open <strong>Settings → Library summary &amp; export</strong> to share your shot log as a CSV spreadsheet or JSON file. Exports do not include photos.</p>
+    <p>Film Meter keeps your history on this iPhone. It has no cloud backup or sync of its own. Your iPhone backup may include it, depending on your settings. <strong>Deleting the app deletes your history.</strong></p>
+
+    <h2>“Local history unavailable”</h2>
+    <p>Do not delete the app. Free some storage on your iPhone, then reopen Film Meter. If the message returns, choose <strong>Export recovery data</strong> and write to us.</p>
+
+    <h2>Reporting a problem</h2>
+    <p>Please include:</p>
+    <ul>
+      <li>your iPhone model, iOS version and Film Meter version;</li>
+      <li>what you did, what you expected and what happened;</li>
+      <li>for a metering problem, the lighting, film ISO, camera, lens and calibration setting, plus the reading from another meter if you have one.</li>
+    </ul>
+    <p>You can also attach <strong>Settings → Export session diagnostics</strong>, saved soon after the problem. Look through any export before you send it. Diagnostics contain no photos, but recovery data can include your records and photo thumbnails.</p>
+  </main>
+  <footer><a href="/film-meter/privacy">Film Meter privacy policy</a></footer>
+</body>
+</html>
