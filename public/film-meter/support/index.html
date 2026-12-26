@@ -48,10 +48,10 @@
     <p>Film Meter logs a frame only when it has a camera, a lens, a loaded roll and a settled reading. The message near the exposure tells you what is missing.</p>
     <ul>
       <li><strong>Set up your camera &amp; lens</strong> or <strong>Load film into this camera:</strong> tap the message.</li>
-      <li><strong>Live estimate · settling:</strong> hold the phone steady for a moment.</li>
-      <li><strong>Below metering range:</strong> the scene is too dark for the iPhone to measure reliably.</li>
+      <li><strong>Hold steady:</strong> hold the phone steady for a moment.</li>
+      <li><strong>Too dark to meter:</strong> the scene is too dark for the iPhone to measure reliably.</li>
     </ul>
-    <p><strong>Hardware limit</strong> is different. The reading is valid, but your camera or lens has no setting that goes further in that direction.</p>
+    <p><strong>Too bright</strong> or <strong>too dark</strong>, with a number of stops, is different. The reading is valid, but your camera or lens has no setting that fits it. Try the change it suggests.</p>
 
     <h2>The camera does not work</h2>
     <p>If Film Meter says camera permission is required, tap <strong>Open Settings</strong> and turn on Camera. If the camera is paused, close other apps that use it and reopen Film Meter.</p>
@@ -62,12 +62,22 @@
 
     <h2>Rolls and frames</h2>
     <ul>
-      <li><strong>See your shots:</strong> tap the thumbnail beside the shutter button.</li>
-      <li><strong>Correct the frame count:</strong> tap the frame number, then choose <strong>Advance frame count</strong> or <strong>Reduce frame count</strong>.</li>
-      <li><strong>Finish or load a roll:</strong> tap the frame number and choose <strong>Manage roll</strong>. Each camera keeps its own roll.</li>
+      <li><strong>See your shots:</strong> tap the roll button beside the shutter button.</li>
+      <li><strong>Correct the frame count:</strong> open the roll and change <strong>Next photo</strong> to the frame your camera is on.</li>
+      <li><strong>Finish or load a roll:</strong> open the roll and tap <strong>Finish roll</strong>, then <strong>Load new film</strong>. Each camera keeps its own roll.</li>
       <li><strong>Delete a frame:</strong> open its photo, tap <strong>Info</strong>, then <strong>Delete frame</strong>. This cannot be undone.</li>
       <li><strong>A photo is missing:</strong> the exposure is saved first, so your settings are still there even if the photo failed.</li>
     </ul>
+
+    <h2>Developed scans (beta versions)</h2>
+    <p>Scan tools are in the TestFlight beta, where they are free.</p>
+    <ol>
+      <li>Save the scans from your lab to Photos or Files. If the lab sent a ZIP file, tap it in the Files app to open it.</li>
+      <li>In Film Meter, open the roll, open its menu and tap <strong>Import scans</strong>. Pick up to 40 images at a time; you can import more afterwards.</li>
+      <li>Check the suggested pairs. They come from frame numbers and file order, not from what is in the pictures. Use the button beside a pair to move or skip a scan.</li>
+      <li>Save the pairs, then open a photo and tap <strong>Compare scan</strong>.</li>
+    </ol>
+    <p>Imported scans stay on your iPhone. Lab scans are often brightened or darkened automatically, so check the negative before you judge an exposure.</p>
 
     <h2>Export and backup</h2>
     <p>Open <strong>Settings → Library summary &amp; export</strong> to share your shot log as a CSV spreadsheet or JSON file. Exports do not include photos.</p>

@@ -25,18 +25,20 @@
 <body>
   <main>
     <h1>Film Meter privacy policy</h1>
-    <p class="dim">Last updated December 22, 2026. Applies to Film Meter 1.0 for iPhone, published by Jacob Hebert.</p>
+    <p class="dim">Last updated December 26, 2026. Applies to Film Meter 1.0 for iPhone, published by Jacob Hebert.</p>
 
     <p>Film Meter does not collect your data. Your readings, shots and photos stay on your iPhone unless you choose to share them. The app has no account, advertising, analytics or tracking, and it does not upload anything.</p>
 
     <h2>Camera</h2>
     <p>Film Meter asks for camera access so it can measure light and take a reference photo when you log a frame. Camera images are processed on your iPhone. You can turn camera access off at any time in iOS Settings; your saved history stays available, but the app cannot meter without it.</p>
-    <p>Film Meter does not ask for your location, microphone, contacts or photo library.</p>
+    <p>Film Meter does not ask for your location, microphone, contacts or photo library. In versions that can import film scans, you pick the images in Apple’s photo or file picker, and the app receives only the ones you pick.</p>
 
     <h2>What the app saves on your iPhone</h2>
     <ul>
       <li>Logged frames: exposure settings, light readings, and the date and time.</li>
       <li>A reference photo and small thumbnail for each frame, when the photo succeeds.</li>
+      <li>Film scans you choose to import: a copy of each image, a small thumbnail, its file name, and the frame you matched it to. This is available in beta versions.</li>
+      <li>How you marked a photo, such as good or too dark, in beta versions.</li>
       <li>Your rolls, cameras, lenses, films and any notes you add to them.</li>
       <li>Calibration and app preferences.</li>
       <li>A random identifier created by the app to label your records. It is not linked to your name, Apple Account or device, and it is not sent anywhere.</li>
@@ -47,6 +49,7 @@
     <p>Nothing leaves the app until you export it and choose where it goes in the iOS share sheet.</p>
     <ul>
       <li><strong>Shot log (CSV or JSON)</strong> contains your logged settings, dates, rolls and gear. The JSON file can also include light readings and your gear and film notes. Neither contains photos.</li>
+      <li><strong>An imported scan</strong> can be shared as its original file.</li>
       <li><strong>Session diagnostics</strong> contains recent meter activity and technical details, including file locations on your iPhone. It contains no photos.</li>
       <li><strong>Recovery data</strong>, offered if the app cannot read its storage, contains your saved records, notes and random identifier, and may include photo thumbnails. It does not contain full reference photos.</li>
     </ul>
@@ -62,6 +65,7 @@
     <p>Your records stay on your iPhone until you delete them.</p>
     <ul>
       <li>Deleting a frame removes it from your history along with its saved reference photo. The app keeps only an internal ID marking it as deleted. Temporary copies made while taking the photo or preparing an export may remain in the app’s private storage until iOS clears them.</li>
+      <li>Removing an imported scan deletes the app’s copy. The original in Photos or Files is not changed.</li>
       <li>If you upgraded from an early test version, an older copy of your records may also remain in the app for recovery.</li>
       <li>Deleting the Film Meter app removes all of its data from your iPhone.</li>
       <li>iPhone backups, including iCloud Backup, may contain Film Meter data, depending on your settings. You manage those backups, and any files you exported, separately.</li>
